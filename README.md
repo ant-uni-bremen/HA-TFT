@@ -4,7 +4,7 @@ Code of the paper
 
 > M. Vakilifard, C. Bockelmann, A. Dekorsy, "Horizon-Aware Temporal Fusion Transformer Architecture for Adaptive
 > SINR Prediction and Proactive Link Adaptation in LEO Satellite Direct-to-Device Communications,"
-> IEEE Open Journal of the Communications Society (under review).
+> IEEE Open Journal of the Communications Society, submitted for publication.
 
 HA-TFT predicts the SINR of a LEO direct-to-device link at a requested horizon `h`. One network serves every
 horizon of the set `calH = {1, 2, 4, 6, 8, 10}` samples: it is trained on randomly drawn horizons with a loss
@@ -159,7 +159,7 @@ If you use this code, please cite the paper (the reference will be completed on 
   title   = {Horizon-Aware Temporal Fusion Transformer Architecture for Adaptive {SINR} Prediction and Proactive
              Link Adaptation in {LEO} Satellite Direct-to-Device Communications},
   journal = {IEEE Open Journal of the Communications Society},
-  note    = {under review}
+  note    = {submitted for publication}
 }
 ```
 
