@@ -1,0 +1,5 @@
+# The script ran with Sionna 1.2.0 + TensorFlow 2.14 and with Sionna 1.2.2 + TensorFlow 2.21.
+sionna>=1.2,<2
+numpy
+scipy
+matplotlib

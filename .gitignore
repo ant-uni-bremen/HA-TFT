@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# trained networks and data files
+runs/
+*.npz
+*.h5
+*.keras

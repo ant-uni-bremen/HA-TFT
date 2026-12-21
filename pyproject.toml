@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hatft"
+version = "1.0.0"
+description = "Horizon-Aware Temporal Fusion Transformer (HA-TFT) for SINR prediction and proactive link adaptation in LEO satellite direct-to-device links"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Mohammadamin Vakilifard" },
+  { name = "Carsten Bockelmann" },
+  { name = "Armin Dekorsy" },
+]
+requires-python = ">=3.9,<3.12"
+dependencies = [
+  "tensorflow>=2.12,<2.16",   # Keras 2; Keras 3 (TensorFlow >= 2.16) rejects the model code, see README
+  "numpy>=1.23,<2",
+  "pandas>=1.5",
+  "scikit-learn>=1.2",
+  "scipy>=1.9",
+  "h5py>=3.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+hatft-train = "hatft.train:main"
+hatft-test = "hatft.test:main"
+
+[tool.setuptools]
+packages = ["hatft"]
+
+[tool.setuptools.package-data]
+hatft = ["resources/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore:non-integer arguments to randrange:DeprecationWarning",
+]

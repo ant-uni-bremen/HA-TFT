@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed under preferred-citation."
+title: "HA-TFT: Horizon-Aware Temporal Fusion Transformer for SINR prediction and proactive link adaptation in LEO satellite direct-to-device links"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Vakilifard
+    given-names: Mohammadamin
+    affiliation: "Department of Communications Engineering, University of Bremen"
+  - family-names: Bockelmann
+    given-names: Carsten
+    affiliation: "Department of Communications Engineering, University of Bremen"
+  - family-names: Dekorsy
+    given-names: Armin
+    affiliation: "Department of Communications Engineering, University of Bremen"
+keywords:
+  - LEO satellite
+  - direct-to-device
+  - SINR prediction
+  - link adaptation
+  - transformer
+preferred-citation:
+  type: article
+  title: "Horizon-Aware Temporal Fusion Transformer Architecture for Adaptive SINR Prediction and Proactive Link Adaptation in LEO Satellite Direct-to-Device Communications"
+  authors:
+    - family-names: Vakilifard
+      given-names: Mohammadamin
+    - family-names: Bockelmann
+      given-names: Carsten
+    - family-names: Dekorsy
+      given-names: Armin
+  journal: "IEEE Open Journal of the Communications Society"
+  notes: "under review"
